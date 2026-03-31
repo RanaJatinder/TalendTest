@@ -3,11 +3,13 @@
   <context confirmationNeeded="false" hide="false" name="Default">
     <contextParameter comment="path of the log file to be downloaded from Dropbox" name="parameter_download_path" prompt="parameter_download_path?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="/StreamingResultsLog.csv" internalId="_FYqHoCskEeylH9nKU4HVOw"/>
     <contextParameter comment="percentage of movie watched above which royalties are due" name="parameter_percent_to_pay_views" prompt="parameter_percent_to_pay_views?" promptNeeded="false" repositoryContextId="built-in" type="id_Float" value="0.2" internalId="_FYqHoSskEeylH9nKU4HVOw"/>
-    <contextParameter comment="path to upload the result file to on Dropbox" name="parameter_upload_path" prompt="parameter_upload_path?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="/StreamingResultsLog_FilteredRecords.csv" internalId="_FYqHoiskEeylH9nKU4HVOw"/>
+    <contextParameter comment="path to upload the result file to on Dropbox" name="parameter_upload_path" prompt="parameter_upload_path?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="/RoyaltiesDue/StreamingResultsLog_FilteredRecords.csv" internalId="_FYqHoiskEeylH9nKU4HVOw"/>
     <contextParameter comment="" name="connection_dropbox_access_token" prompt="connection_dropbox_access_token?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="" internalId="_JCldICxcEfGIU-n9Sjj6pA"/>
   </context>
   <parameters>
     <elementParameter field="CLOSED_LIST" name="LOG4J_RUN_LEVEL" value="Info" show="false"/>
+    <elementParameter field="TEXT" name="JOB_RUN_VM_ARGUMENTS" value="{&quot;JOB_RUN_VM_ARGUMENTS&quot;:[&quot;-Xms256M&quot;,&quot;-Xmx1024M&quot;,&quot;-Djavax.net.debug=ssl,handshake,trustmanager&quot;,&quot;-Djavax.net.ssl.trustStore=C:\\Program Files\\Java\\jdk-17\\lib\\security\\cacerts&quot;,&quot;-Djavax.net.ssl.trustStorePassword=changeit&quot;,&quot;-Djavax.net.ssl.trustStoreType=pkcs12&quot;]}" show="false"/>
+    <elementParameter field="CHECK" name="JOB_RUN_VM_ARGUMENTS_OPTION" value="true" show="false"/>
     <elementParameter field="TEXT" name="SCREEN_OFFSET_X" value="0" show="false"/>
     <elementParameter field="TEXT" name="SCREEN_OFFSET_Y" value="0" show="false"/>
     <elementParameter field="TEXT" name="REPOSITORY_CONNECTION_ID" value="" show="false"/>
